@@ -313,8 +313,9 @@ a {
   max-width: 420px;
 }
 
-.terminal-menu p {
+.terminal-menu a {
   display: block;
+  text-decoration: none;
   color: #f4f6fb;
   border: 1px solid rgba(126, 161, 255, 0.5);
   background: rgba(20, 28, 42, 0.68);
@@ -323,11 +324,20 @@ a {
   font-size: 0.86rem;
   letter-spacing: 0.7px;
   text-transform: uppercase;
+  transition: border-color 0.2s ease, color 0.2s ease, background-color 0.2s ease, transform 0.2s ease;
 }
 
-.terminal-menu p::before {
+.terminal-menu a::before {
   content: "> ";
   color: #72ffa8;
+}
+
+.terminal-menu a:hover,
+.terminal-menu a:focus-visible {
+  border-color: #72ffa8;
+  color: #72ffa8;
+  background: rgba(15, 32, 25, 0.8);
+  transform: translateX(4px);
 }
 
 .terminal-loading {
@@ -1104,6 +1114,34 @@ a {
 .project-tile h3 {
   font-size: 1.45rem;
   margin-top: 2px;
+}
+
+.level-label {
+  font-size: 0.78rem;
+  letter-spacing: 1.1px;
+  color: #7ea1ff;
+  margin-top: 6px;
+}
+
+.level-year {
+  margin: 2px 0 0;
+  font-size: 0.82rem;
+  letter-spacing: 0.8px;
+  color: #bcd5f2;
+}
+
+.level-role {
+  margin: 2px 0 0;
+  font-size: 0.8rem;
+  letter-spacing: 0.8px;
+  color: #d8deea;
+}
+
+.level-rating {
+  margin: -4px 0 0;
+  color: #ffd95d;
+  font-size: 1rem;
+  letter-spacing: 1px;
 }
 
 /* Color-coded project titles for quick visual scanning */
