@@ -53,19 +53,42 @@
       </div>
       <div class="container hero-grid">
         <div class="hero-copy">
-          <h2 id="welcome-heading">Building Playful Worlds Through Code</h2>
-          <p class="hero-description">
-            I'm Jared, a gameplay programmer building Unity games with C#. I specialise in combat systems, enemy AI, and gameplay mechanics.
-          </p>
-          <div class="hero-actions">
-            <a class="button button-primary" href="#projects">View Projects</a>
-            <a class="button button-secondary" href="#contact">Get In Touch</a>
-            <a class="button button-cv" href="Assets/CV/Jared-Akigbesote-CV.pdf" download>Download CV</a>
+          <div class="hero-terminal" aria-label="Opening game menu">
+            <p class="terminal-line terminal-title">JARED.EXE</p>
+            <p class="terminal-line terminal-role">GAMEPLAY PROGRAMMER</p>
+            <p class="terminal-line terminal-stack">UNITY // C#</p>
+            <nav class="terminal-menu" aria-label="Opening menu links">
+              <p>START PROJECTS</p>
+              <p>VIEW ABOUT</p>
+              <p>CONTACT</p>
+              <p>DOWNLOAD CV</p>
+            </nav>
+            <div class="terminal-loading" aria-label="Loading animation">
+              <p>LOADING<span class="loading-dots" aria-hidden="true"></span></p>
+              <div class="loading-bar" aria-hidden="true"><span></span></div>
+            </div>
+          </div>
+          <div class="hero-reel" aria-label="Gameplay reel highlights">
+            <div class="hero-reel-tile">
+              <img src="Assets/Css/GiFs/MarshGif.gif" alt="Marsh's Run gameplay preview"
+                onerror="this.onerror=null;this.src='Assets/Images/Marsh\'s-run.png';" />
+              <span>Marsh's Run Movement Loop</span>
+            </div>
+            <div class="hero-reel-tile">
+              <img src="Assets/Css/GiFs/RealmofArgdaGIF.gif" alt="Realm Of Ardga gameplay preview"
+                onerror="this.onerror=null;this.src='Assets/Images/featured-project.png';" />
+              <span>Realm Of Ardga Combat</span>
+            </div>
+            <div class="hero-reel-tile">
+              <img src="Assets/Css/GiFs/Cyberthreatgif.gif" alt="Cyber Threat gameplay preview"
+                onerror="this.onerror=null;this.src='Assets/Images/Cyber-Threat.png';" />
+              <span>Cyber Threat Encounters</span>
+            </div>
           </div>
         </div>
 
         <div class="featured-project-wrap" aria-label="Featured project">
-          <div class="featured-project-banner">Featured Project</div>
+          <div class="featured-project-banner">Featured Build</div>
           <article class="featured-project-box">
             <div class="featured-project-image">
               <iframe src="https://www.youtube.com/embed/cj3sl-19QPA" title="Realm Of Ardga gameplay trailer"
@@ -80,7 +103,12 @@
             </p>
             <h3>Realm Of Ardga</h3>
             <p>Realm Of Ardga is a top-down action RPG set in a fantasy world.</p>
-            <a href="#projects" class="project-link">View Project Details -></a>
+            <div class="mission-meta" aria-label="Featured build features">
+              <span class="mission-chip">AI Behaviours</span>
+              <span class="mission-chip">RPG Combat</span>
+              <span class="mission-chip">Boss Encounters</span>
+            </div>
+            <a href="#projects" class="project-link">View Build Details -></a>
           </article>
         </div>
       </div>
@@ -88,66 +116,6 @@
 
     <div class="section-neon-divider" aria-hidden="true"></div>
 
-    <!-- About Section -->
-
-    <section id="about" class="content-section">
-      <div class="container about-grid">
-        <h2>About Me</h2>
-        <div class="profile-text-container">
-          <div id="profile-text">
-            <p>
-              I am a game developer and programmer who enjoys building
-              interactive experiences that people genuinely connect with.
-            </p>
-            <p>
-              My interest in games began when I was young. After I was gifted a
-              PlayStation 1, I spent countless hours exploring digital worlds.
-              One of my favorite PS1 games was 3DO Army Men. Later, I got a
-              PlayStation 2 and discovered an even bigger library of titles,
-              including Metal Gear Solid, Ace Combat 4, Call of Duty: World at
-              War, Battlefield 2, Commandos 2, Gran Turismo 3, and one of
-              my personal favorites, Secret Weapons Over Normandy.
-            </p>
-            <p>
-              I also played games on my laptop, and one game I played all the
-              time was Goodgame Empire. That was my first experience with
-              management and strategy gameplay. My brother had an Xbox 360, and
-              I used to watch him play The Elder Scrolls V: Skyrim. When I
-              finally played it myself, I quickly became obsessed with its world
-              and the freedom it gave players to explore.
-            </p>
-            <p>
-              Another very important game for me was Disney Infinity, especially
-              Toy Box mode. I spent hours building mini-games with its logic
-              tools, and that is where my interest in creating games really
-              started to grow. Games are more than entertainment to me. They are
-              art, a way to connect with people, a way to tell stories, and a
-              way to discover new things about ourselves.
-            </p>
-            <p>
-              My goal is to create games that inspire joy and stay with players
-              for years, just like the games from my childhood stayed with me.
-              In 2024, I started a coding course to build my programming
-              foundations. After finishing it, I downloaded Unity and began
-              learning game development and C#. Since then, I have been building
-              projects independently, improving every day, and enjoying the
-              journey.
-            </p>
-          </div>
-          <div id="profile-text-secondary">
-            <p>
-              This portfolio showcases projects I have worked on, including
-              games and software applications.
-            </p>
-            <p>
-              In each project, I focus on a specific gameplay mechanic or
-              software challenge to push myself and learn new skills. I hope you
-              enjoy exploring my work.
-            </p>
-          </div>
-        </div>
-      </div>
-    </section>
     <!-- Projects Section -->
     <section id="projects" class="content-section">
       <div class="container">
@@ -253,82 +221,76 @@
             </div>
           </article>
         </div>
+        <div class="more-projects-wrap">
+          <details class="more-projects-dropdown">
+            <summary class="button button-secondary">More Software Projects</summary>
+            <ul class="more-projects-list" aria-label="Software project links">
+              <li><a href="nccinema.html">NC Cinema</a></li>
+              <li><a href="elden-guides.html">Elden Guides</a></li>
+              <li><a href="gkq.html">General Knowledge Quiz</a></li>
+            </ul>
+          </details>
+        </div>
+      </div>
+    </section>
 
-        <br />
+    <!-- About Section -->
 
-        <h3 class="section-subheading">Software</h3>
-        <div class="project-grid software-grid">
-          <article class="project-tile" data-project-url="nccinema.html">
-            <div class="project-tile-image">
-              <img src="Assets/Images/NCmain.png" alt="Project screenshot placeholder" />
-            </div>
-            <h3>NC Cinema</h3>
-            <h4>2025</h4>
-            <h5>Solo Developer</h5>
+    <section id="about" class="content-section">
+      <div class="container about-grid">
+        <h2>About Me</h2>
+        <div class="profile-text-container">
+          <div id="profile-text">
             <p>
-              A full-stack cinema booking web application with user authentication, movie browsing, and secure ticket reservations.
+              I am a game developer and programmer who enjoys building
+              interactive experiences that people genuinely connect with.
             </p>
-            <h4 class="project-tech-heading">Technologies Used</h4>
-            <ul class="project-tech-list">
-              <li>Django</li>
-              <li>Python</li>
-              <li>HTML</li>
-              <li>CSS</li>
-              <li>SQLite</li>
-              <li>Cloudinary</li>
-              <li>Heroku</li>
-            </ul>
-            <div class="project-links">
-              <a class="project-box-button github-button" href="https://github.com/jaredakigbesote/cinema-p4"
-                target="_blank" rel="noopener noreferrer">GitHub Repo</a>
-            </div>
-          </article>
-          <article class="project-tile" data-project-url="elden-guides.html">
-            <div class="project-tile-image">
-              <img src="Assets/Images/EldenGuides.png" alt="Project screenshot placeholder" />
-            </div>
-            <h3>Elden Guides</h3>
-            <h4>2024</h4>
-            <h5>Solo Developer</h5>
             <p>
-              A responsive Elden Ring fan website featuring guides, game mechanics resources, and helpful tools for players.
+              My interest in games began when I was young. After I was gifted a
+              PlayStation 1, I spent countless hours exploring digital worlds.
+              One of my favorite PS1 games was 3DO Army Men. Later, I got a
+              PlayStation 2 and discovered an even bigger library of titles,
+              including Metal Gear Solid, Ace Combat 4, Call of Duty: World at
+              War, Battlefield 2, Commandos 2, Gran Turismo 3, and one of
+              my personal favorites, Secret Weapons Over Normandy.
             </p>
-            <h4 class="project-tech-heading">Technologies Used</h4>
-            <ul class="project-tech-list">
-              <li>HTML5</li>
-              <li>CSS3</li>
-              <li>Responsive Design</li>
-            </ul>
-            <div class="project-links">
-              <a class="project-box-button github-button" href="https://github.com/jaredakigbesote/Eguides-project"
-                target="_blank" rel="noopener noreferrer">GitHub Repo</a>
-              <a class="project-box-button" href="https://jaredakigbesote.github.io/Eguides-project/"
-                target="_blank" rel="noopener noreferrer">View Live</a>
-            </div>
-          </article>
-          <article class="project-tile" data-project-url="gkq.html">
-            <div class="project-tile-image">
-              <img src="Assets/Images/Quizmain.png" alt="Project screenshot placeholder" />
-            </div>
-            <h3>General Knowledge Quiz</h3>
-            <h4>2025</h4>
-            <h5>Solo Developer</h5>
             <p>
-              A fast-paced interactive quiz application with a 30-second timer, multiple-choice questions, and instant feedback scoring.
+              I also played games on my laptop, and one game I played all the
+              time was Goodgame Empire. That was my first experience with
+              management and strategy gameplay. My brother had an Xbox 360, and
+              I used to watch him play The Elder Scrolls V: Skyrim. When I
+              finally played it myself, I quickly became obsessed with its world
+              and the freedom it gave players to explore.
             </p>
-            <h4 class="project-tech-heading">Technologies Used</h4>
-            <ul class="project-tech-list">
-              <li>HTML5</li>
-              <li>CSS3</li>
-              <li>JavaScript</li>
-            </ul>
-            <div class="project-links">
-              <a class="project-box-button github-button" href="https://github.com/jaredakigbesote/quiz" target="_blank"
-                rel="noopener noreferrer">GitHub Repo</a>
-              <a class="project-box-button" href="https://jaredakigbesote.github.io/quiz/" target="_blank"
-                rel="noopener noreferrer">View Live</a>
-            </div>
-          </article>
+            <p>
+              Another very important game for me was Disney Infinity, especially
+              Toy Box mode. I spent hours building mini-games with its logic
+              tools, and that is where my interest in creating games really
+              started to grow. Games are more than entertainment to me. They are
+              art, a way to connect with people, a way to tell stories, and a
+              way to discover new things about ourselves.
+            </p>
+            <p>
+              My goal is to create games that inspire joy and stay with players
+              for years, just like the games from my childhood stayed with me.
+              In 2024, I started a coding course to build my programming
+              foundations. After finishing it, I downloaded Unity and began
+              learning game development and C#. Since then, I have been building
+              projects independently, improving every day, and enjoying the
+              journey.
+            </p>
+          </div>
+          <div id="profile-text-secondary">
+            <p>
+              This portfolio showcases projects I have worked on, including
+              games and software applications.
+            </p>
+            <p>
+              In each project, I focus on a specific gameplay mechanic or
+              software challenge to push myself and learn new skills. I hope you
+              enjoy exploring my work.
+            </p>
+          </div>
         </div>
       </div>
     </section>
