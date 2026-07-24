@@ -1,4 +1,5 @@
-@import url("https://fonts.googleapis.com/css2?family=Aldrich&family=Manrope:wght@400;500;600;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Silkscreen:wght@400;700&display=swap");
 
 :root {
   --bg: #0d0f14;
@@ -51,10 +52,26 @@ body::before {
 
 h1,
 h2,
-h3 {
-  font-family: "Aldrich", "Segoe UI", sans-serif;
+h3,
+h4,
+h5,
+h6 {
+  font-family: "Silkscreen", sans-serif !important;
+  font-weight: 400;
   letter-spacing: 0.45px;
   line-height: 1;
+}
+
+.silkscreen-regular {
+  font-family: "Silkscreen", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.silkscreen-bold {
+  font-family: "Silkscreen", sans-serif;
+  font-weight: 700;
+  font-style: normal;
 }
 
 a {
@@ -494,6 +511,18 @@ a {
 
 .software-grid {
   grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.games-grid .project-tile:nth-child(2n) {
+  margin-top: 12px;
+}
+
+.software-grid .project-tile:nth-child(3n + 2) {
+  margin-top: 10px;
+}
+
+.software-grid .project-tile:nth-child(3n) {
+  margin-top: 18px;
 }
 
 .section-subheading {
@@ -971,6 +1000,12 @@ footer {
     gap: 22px;
   }
 
+  .games-grid .project-tile:nth-child(2n),
+  .software-grid .project-tile:nth-child(3n + 2),
+  .software-grid .project-tile:nth-child(3n) {
+    margin-top: 0;
+  }
+
   .hud-stats {
     order: 3;
     width: 100%;
@@ -1039,6 +1074,12 @@ footer {
   .project-grid,
   .software-grid {
     grid-template-columns: 1fr;
+  }
+
+  .games-grid .project-tile:nth-child(2n),
+  .software-grid .project-tile:nth-child(3n + 2),
+  .software-grid .project-tile:nth-child(3n) {
+    margin-top: 0;
   }
 
   .project-links {
