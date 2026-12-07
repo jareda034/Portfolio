@@ -649,6 +649,67 @@ a {
   transition: transform 0.35s ease;
 }
 
+.idan-cover {
+  position: relative;
+  display: grid;
+  align-content: center;
+  justify-items: center;
+  gap: 8px;
+  overflow: hidden;
+  color: #f7e9c5;
+  background:
+    radial-gradient(ellipse at center, rgba(91, 63, 117, 0.66), transparent 58%),
+    linear-gradient(135deg, #151927, #30213d 52%, #111722);
+}
+
+.idan-cover::before,
+.idan-cover::after {
+  content: "";
+  position: absolute;
+  width: 70%;
+  height: 70%;
+  border: 1px solid rgba(255, 217, 93, 0.38);
+  transform: rotate(45deg);
+  pointer-events: none;
+}
+
+.idan-cover::after {
+  width: 52%;
+  height: 52%;
+  border-color: rgba(192, 155, 244, 0.46);
+  transform: rotate(22.5deg);
+}
+
+.idan-cover-mark,
+.idan-cover-title,
+.idan-cover-subtitle {
+  position: relative;
+  z-index: 1;
+}
+
+.idan-cover-mark {
+  color: var(--accent-strong);
+  font-size: 1.8rem;
+  line-height: 1;
+}
+
+.idan-cover-title {
+  color: #fff1bd;
+  font-family: "Silkscreen", sans-serif;
+  font-size: clamp(2rem, 5vw, 3.2rem);
+  letter-spacing: 0.16em;
+  line-height: 1.2;
+  text-shadow: 0 0 20px rgba(255, 202, 40, 0.34);
+}
+
+.idan-cover-subtitle {
+  color: #d7c9e8;
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-align: center;
+}
+
 .featured-project-box:hover .featured-project-image img,
 .featured-project-box:hover .featured-project-image iframe {
   transform: scale(1.04);
@@ -759,7 +820,8 @@ a {
 }
 
 #profile-text,
-#profile-text-secondary {
+#profile-text-secondary,
+.profile-text-panel {
   color: var(--muted);
   border: 1px solid rgba(255, 255, 255, 0.13);
   background: rgba(11, 14, 21, 0.56);
@@ -770,7 +832,8 @@ a {
 }
 
 #profile-text p + p,
-#profile-text-secondary p + p {
+#profile-text-secondary p + p,
+.profile-text-panel p + p {
   margin-top: 12px;
 }
 
@@ -1484,7 +1547,8 @@ footer {
   }
 
   #profile-text,
-  #profile-text-secondary {
+  #profile-text-secondary,
+  .profile-text-panel {
     padding: 18px;
   }
 

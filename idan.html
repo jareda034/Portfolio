@@ -1,0 +1,315 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Idan is a 2D roguelite shop-management game about running a magical spellcrafting business."
+    />
+    <title>Idan | Jared Akigbesote</title>
+    <link rel="stylesheet" href="Assets/Css/style.css" />
+    <script src="Assets/Js/pixel-bg.js" defer></script>
+    <script src="Assets/Js/game-ui.js" defer></script>
+  </head>
+
+  <body>
+    <div class="xp-hud" aria-hidden="true">
+      <span class="xp-label">XP</span>
+      <div class="xp-track">
+        <div class="xp-fill" id="xp-fill"></div>
+      </div>
+    </div>
+    <div
+      class="achievement-toast"
+      id="achievement-toast"
+      role="status"
+      aria-live="polite"
+    ></div>
+    <div class="cursor-dot" id="cursor-dot" aria-hidden="true"></div>
+    <div class="cursor-ring" id="cursor-ring" aria-hidden="true"></div>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <div class="brand-block">
+          <h1>Idan</h1>
+          <p id="subtitle">Flagship Project | 2D Roguelite Shop Management</p>
+        </div>
+        <div class="hud-stats" aria-label="Project status">
+          <div class="hud-stat-chip">
+            <span class="hud-dot"></span>
+            <span>In Development</span>
+          </div>
+          <div class="hud-stat-chip">
+            <span class="hud-dot hud-dot-warn"></span>
+            <span>Independent Game</span>
+          </div>
+          <nav aria-label="Project navigation">
+            <ul id="navbar">
+              <li class="nav-item"><a href="#overview">Overview</a></li>
+              <li class="nav-item"><a href="#vision">Vision</a></li>
+              <li class="nav-item"><a href="#systems">Systems</a></li>
+              <li class="nav-item"><a href="#contribution">My Role</a></li>
+              <li class="nav-item"><a href="#contact">Contact</a></li>
+            </ul>
+          </nav>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero-section">
+        <div class="hero-backdrop" aria-hidden="true">
+          <canvas id="hero-pixel-canvas"></canvas>
+        </div>
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow">Unity | C# | Game Design &amp; Gameplay Programming</p>
+            <h2 id="welcome-heading">Build Your Business. Brew Your Own Fortune.</h2>
+            <p class="hero-description">
+              Idan is a 2D roguelite shop-management game where you play an
+              aspiring mage building a spellcrafting business. Fulfil customer
+              orders, craft magical tomes, manage your finances, and grow your
+              shop while earning enough gold to meet increasingly demanding
+              rent payments.
+            </p>
+            <div class="hero-actions">
+              <a class="button button-primary" href="#overview">Explore Idan</a>
+              <a class="button button-secondary" href="index.html#projects">Back To Portfolio</a>
+            </div>
+          </div>
+
+          <article class="featured-project-box" aria-label="Project quick facts">
+            <div class="featured-project-image idan-cover" role="img" aria-label="Idan, a magical spellcraft shop">
+              <span class="idan-cover-mark" aria-hidden="true">*</span>
+              <span class="idan-cover-title">IDAN</span>
+              <span class="idan-cover-subtitle">A SPELLCRAFTING ROGUELITE</span>
+            </div>
+            <div class="featured-project-tag">Flagship Project</div>
+            <h3>Idan</h3>
+            <p>Genre: 2D Roguelite / Shop Management</p>
+            <p>Role: Game Designer &amp; Gameplay Programmer</p>
+            <p>Engine: Unity | Language: C#</p>
+            <p>Development: 2026 - Present</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="overview" class="content-section">
+        <div class="container about-grid">
+          <h2>Project Overview</h2>
+          <div class="profile-text-container">
+            <div id="profile-text">
+              <p>
+                Idan brings together the time pressure of running a shop and
+                the experimentation of a roguelite. Players take orders from
+                customers, craft magical tomes, manage money, and invest in
+                their business as rent becomes more demanding.
+              </p>
+              <p>
+                Rather than follow a fixed progression path, players shape
+                their run through interconnected crafting, reputation, economy,
+                and progression systems. Each decision helps define how the
+                business operates and what risks the player is willing to take.
+              </p>
+            </div>
+            <div id="profile-text-secondary">
+              <p>
+                <strong>Project:</strong> Independent game
+              </p>
+              <p>
+                <strong>Genre:</strong> 2D roguelite / shop management
+              </p>
+              <p>
+                <strong>Engine and language:</strong> Unity and C#
+              </p>
+              <p>
+                <strong>Development:</strong> 2026 - Present
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="vision" class="content-section">
+        <div class="container">
+          <h2>Design Vision</h2>
+          <div class="project-grid">
+            <article class="project-tile">
+              <h3>Ownership Through Choice</h3>
+              <p>
+                Idan is designed to give players a sense of ownership over
+                their business and the strategies they develop during a run.
+              </p>
+              <p>
+                Progression should come from meaningful choices, not just
+                buying increasingly powerful upgrades. Players can specialise,
+                build synergies, and find an approach that suits their
+                playstyle.
+              </p>
+            </article>
+            <article class="project-tile">
+              <h3>Reward with Responsibility</h3>
+              <p>
+                Greater rewards often bring greater responsibility, pressure,
+                or risk. Players decide how much they are willing to take on in
+                pursuit of a more successful business.
+              </p>
+              <p>
+                This tension connects the moment-to-moment work of serving
+                customers with the longer-term challenge of making rent and
+                growing the shop.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="systems" class="content-section">
+        <div class="container">
+          <h2>Core Gameplay Systems</h2>
+          <div class="project-grid">
+            <article class="project-tile">
+              <h3>Interactive Spell Crafting</h3>
+              <p>
+                Create magical tomes through brewing and rune-inscribing
+                mechanics. Players manage qualities such as temperature,
+                potency, precision, and stability while crafting.
+              </p>
+              <h4 class="project-tech-heading">Crafting Factors</h4>
+              <ul class="project-tech-list">
+                <li>Brewing and rune inscription.</li>
+                <li>Temperature and potency.</li>
+                <li>Precision and stability.</li>
+              </ul>
+            </article>
+            <article class="project-tile">
+              <h3>Customers and Reputation</h3>
+              <p>
+                Fulfil customer orders within time constraints while managing
+                expectations and social demographics. Customer spending and
+                reputation feed into the wider business.
+              </p>
+              <h4 class="project-tech-heading">Shop Decisions</h4>
+              <ul class="project-tech-list">
+                <li>Time-based order fulfilment.</li>
+                <li>Customer expectations and demographics.</li>
+                <li>Reputation linked to business growth.</li>
+              </ul>
+            </article>
+            <article class="project-tile">
+              <h3>Economy and Rent</h3>
+              <p>
+                Balance customer spending, business investment, reputation, and
+                rent payments. The shop must earn enough to keep up as rent
+                grows more demanding.
+              </p>
+              <h4 class="project-tech-heading">Business Management</h4>
+              <ul class="project-tech-list">
+                <li>Manage finances and business investment.</li>
+                <li>Earn gold to meet rent payments.</li>
+                <li>Respond to increasingly demanding costs.</li>
+              </ul>
+            </article>
+            <article class="project-tile">
+              <h3>Roguelite Progression</h3>
+              <p>
+                Theory Books and gameplay modifiers help players develop
+                specialised builds and discover synergies between systems.
+              </p>
+              <h4 class="project-tech-heading">Build Development</h4>
+              <ul class="project-tech-list">
+                <li>Theory Books and gameplay modifiers.</li>
+                <li>Specialisation across business systems.</li>
+                <li>Discoverable build synergies.</li>
+              </ul>
+            </article>
+            <article class="project-tile">
+              <h3>Player-Controlled Difficulty</h3>
+              <p>
+                Purchasable Mage Badges let players increase customer traffic
+                and earning potential in exchange for greater pressure.
+              </p>
+              <h4 class="project-tech-heading">Risk and Reward</h4>
+              <ul class="project-tech-list">
+                <li>Opt into increased customer traffic.</li>
+                <li>Raise earning potential.</li>
+                <li>Accept a more demanding shop pace.</li>
+              </ul>
+            </article>
+            <article class="project-tile">
+              <h3>Shop Customisation</h3>
+              <p>
+                Develop the shop with a grid-based furniture placement system
+                designed to support shop customisation and reputation
+                progression.
+              </p>
+              <h4 class="project-tech-heading">Shop Development</h4>
+              <ul class="project-tech-list">
+                <li>Grid-based furniture placement.</li>
+                <li>Customise and develop the shop.</li>
+                <li>Connect shop growth with reputation.</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="contribution" class="content-section">
+        <div class="container about-grid">
+          <h2>My Contribution</h2>
+          <div class="profile-text-container">
+            <div class="profile-text-panel">
+              <p>
+                As the sole developer of Idan, I am responsible for both the
+                creative direction and technical development of the project.
+                My role spans gameplay design, modular C# architecture,
+                implementation in Unity, playtesting, and iteration.
+              </p>
+            </div>
+            <div class="profile-text-panel">
+              <p>
+                Idan is an opportunity to explore how interconnected systems
+                can create meaningful decisions and emergent gameplay, while
+                strengthening my skills in software architecture, game
+                balancing, iterative design, and project scope management.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer id="contact">
+      <div class="container">
+        <h2 id="contact-heading">Project Contact</h2>
+        <nav aria-label="Contact links">
+          <ul id="contact-bar">
+            <li class="nav-item">
+              <a
+                href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=jakigbesotewm@gmail.com&amp;su=Idan%20Project%20Inquiry"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Email</a
+              >
+            </li>
+            <li class="nav-item">
+              <a
+                href="https://www.linkedin.com/in/jared-akigbesote-3b79b0327/"
+                target="_blank"
+                rel="noopener noreferrer"
+                >LinkedIn</a
+              >
+            </li>
+            <li class="nav-item">
+              <a href="https://github.com/jareda034" target="_blank" rel="noopener noreferrer">GitHub</a>
+            </li>
+            <li class="nav-item">
+              <a href="https://ping-wing.itch.io/" target="_blank" rel="noopener noreferrer">Itch.io</a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </footer>
+  </body>
+</html>
